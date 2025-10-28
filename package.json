@@ -1,5 +1,5 @@
 {
-  "name": "flyonui-mcp",
+  "name": "@iflow-mcp/flyonui-mcp",
   "type": "module",
   "version": "1.0.2",
   "main": "index.js",
